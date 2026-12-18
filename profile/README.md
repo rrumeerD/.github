@@ -9,8 +9,8 @@ i just post f$cking bullshit here
 
 ## Current Goal
 
-Making (The Menu)[https://rrumeerd.github.io/M3NU]
-Porting Blender to web,   (89% done)
+Making [THE M3NU](https://rrumeerd.github.io/M3NU) </br>
+Porting Blender to web            (89% done) </br>
 porting oneshot to web using wasm (14% done)
 
 

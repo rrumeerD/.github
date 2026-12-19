@@ -11,15 +11,15 @@ i just post f$cking bullshit here
 
 Ported DELTARUNE to web </br>
 Ported UNDERTALE to web </br>
-Ported BeatBlock to web </br>  
-Ported ONESHOT to web, (i HATE .xyz files) </br>
+Ported BeatBlock to web </br> Ported ONESHOT to web, (i HATE .xyz files) </br>
+Ported Undertale Yellow to web </br>
+Ported Deltatravelers to web
 
 ## Current Goals
 Making [THE M3NU](https://rrumeerd.github.io/M3NU) </br>
 Porting Blender to web            (89% done) </br>
 porting CupHead to web            (28% done) </br>
 Making my own Browser             (68% done) </br>
-update: idk if i'm insane for this but i just wanna port everything, undertale yellow, stardew valley, minecraft, terraria, oneshot we, ultrakill and celeste,
 
 ## Where do i find the ports and apps you made?
 

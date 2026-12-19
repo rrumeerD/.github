@@ -12,11 +12,11 @@ i just post f$cking bullshit here
 Ported DELTARUNE to web </br>
 Ported UNDERTALE to web </br>
 Ported BeatBlock to web </br>  
+Ported ONESHOT to web, (i HATE .xyz files) </br>
 
 ## Current Goals
 Making [THE M3NU](https://rrumeerd.github.io/M3NU) </br>
 Porting Blender to web            (89% done) </br>
-porting oneshot to web using wasm (14% done) update: first frame drawn, reached startscreen, crashes when trying to start the game </br>
 porting CupHead to web            (28% done) </br>
 Making my own Browser             (68% done) </br>
 

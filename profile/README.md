@@ -1,11 +1,7 @@
 # Hi there
 
-this org exists of 1 person with multiple accounts, 
-
-## Funfacts
-
-i created this org for absolutely no reason </br>
-i just post f$cking bullshit here
+this org exists of 1 person with multiple accounts, </br>
+I mostly make webports.
 
 ## Completed Goals
 

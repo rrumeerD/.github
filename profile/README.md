@@ -20,6 +20,9 @@ Making [THE M3NU](https://rrumeerd.github.io/M3NU) </br>
 Porting Blender to web            (89% done) </br>
 porting CupHead to web            (28% done) </br>
 Making my own Browser             (68% done) </br>
+Porting Celeste to web </br>
+Porting Oneshot WE to web </br>
+Porting Minecraft 21.3 to web </br>
 
 ## Where do i find the ports and apps you made?
 
